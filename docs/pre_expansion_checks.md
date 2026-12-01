@@ -52,7 +52,7 @@ Attribution: weather reanalysis from ECMWF/Copernicus ERA5, processed and served
 
 ## Reproduction
 
-Use Python 3.11.11 with `requirements-terrain.txt` installed and the preserved raw inputs outside Git. Substitute paths in the following commands; `--session-date` records the actual execution date. `scripts/01_download_era5.py` is the untouched original and is not needed.
+Use Python 3.11.11 with `requirements-terrain.txt` installed and the preserved raw inputs outside Git. Substitute paths in the following commands; `--session-date` records the actual execution date.
 
 ```bash
 python scripts/19_validate_fixed_tilt_pv.py --headless --session-date 2026-11-24 \

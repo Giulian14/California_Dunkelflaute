@@ -33,7 +33,7 @@ python -m pip check
 
 This keeps the reconstruction separate from the author's working `California_Reanalysis` environment. A successful install and `pip check` would establish dependency consistency; rerunning the analysis is still needed to validate scientific outputs.
 
-The analysis requires the two existing ERA5 NetCDF files in `data/raw/`. The boundary GeoJSON is included in the repository. Skip `01_download_era5.py` when the data already exist; its original request is preserved for reference. No Copernicus credentials are required to run the analysis on existing files. `cdsapi` is included only because the repository also contains that original acquisition script.
+The analysis requires the two existing ERA5 NetCDF files in `data/raw/`. The boundary GeoJSON is included in the repository. No Copernicus credentials are required to run the analysis on existing files. The bounded validation downloader uses `cdsapi`.
 
 ## Verification after installation
 
@@ -84,3 +84,23 @@ A separate Python 3.11.11 Linux environment installed `requirements-terrain.txt`
 ## Continuity verification
 
 The November 24 weather-file/event continuity experiment reused the existing clean Python 3.11.11 terrain environment with no new packages. All **85 tests** pass (72 earlier + 13 continuity tests). `18_verify_chunk_continuity.py` accepts the original raw file paths and mask as optional arguments, writes/reopens temporary NetCDF partitions, and removes them afterward. It makes no network request. The reusable helper reads one weather pair plus its preceding bracket and joins compact resource means before global event analysis. Real adjacent-month acquisition and a resumable production runner remain separate work.
+
+## Original January workflow from raw files
+
+For the full workflow using existing raw ERA5 inputs:
+
+Use the instant and accumulated NetCDF files from the original January request. The scripts resolve paths relative to the project directory.
+
+Run scripts in this order once the input files are available locally:
+
+```text
+scripts/02_inspect_era5.py
+scripts/02b_build_california_mask.py
+scripts/03_california_averages.py
+scripts/04_wind_capacity_factor.py
+scripts/05_solar_resource_proxy.py
+scripts/05b_align_hourly_resources.py
+scripts/06_detect_trial_periods.py
+```
+
+Inputs belong in `data/raw/`, with the saved Census GeoJSON in `data/boundaries/`. Derived files go to `data/processed/`; figures and tables go to `results/figures/` and `results/tables/`.

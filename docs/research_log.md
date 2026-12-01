@@ -10,7 +10,7 @@ The log was created on **November 23, 2026**. Earlier entries below are reconstr
 | --- | --- | --- |
 | 1 | Created a dedicated Conda environment and resolved a Spyder interpreter mismatch between two Anaconda installations. The active project interpreter was verified before analysis. | [Environment notes](environment.md) |
 | 2 | Repaired NetCDF access. Initial shared-library and missing-module failures were followed by interpreter correction and successful library imports. Spyder kernel compatibility changed from the 3.0 series to 3.1.7 after an application update. | [Environment notes](environment.md); conversation outputs |
-| 3 | Requested hourly ERA5 single-levels for January 2020, variables u100, v100, t2m, ssrd, area [42, −125, 32, −114]. Existing data were reused throughout subsequent work. | [Original request script](../scripts/01_download_era5.py) |
+| 3 | Requested hourly ERA5 single-levels for January 2020, variables u100, v100, t2m, ssrd, area [42, −125, 32, −114]. Existing data were reused throughout subsequent work. | [Original request script](https://github.com/Giulian14/California_Dunkelflaute/blob/7726d7b7a04d06d4fa423f69e2791c31c32f79c9/scripts/01_download_era5.py) |
 | 4 | Identified a ZIP response despite its `.nc` filename and extracted separate instantaneous and accumulated NetCDF files. The original download script does not perform extraction and is skipped for analysis. | [README data notes](../README.md#data) |
 | 5 | Opened both files, checked coordinates, units and expected variables, and verified 744 consecutive hourly timestamps on the 41 × 45 grid. | [Inspection script](../scripts/02_inspect_era5.py); [full verification](full_workflow_verification.json) |
 | 6 | Computed 100 m speed from vector components, converted kelvin to Celsius, and divided hourly ssrd accumulations by 3600 to obtain preceding-hour mean irradiance. | [Inspection script](../scripts/02_inspect_era5.py) |
@@ -325,6 +325,14 @@ The author reported that the first CDS batch had not been started and requested 
 Checked ZIP integrity, extracted it into an isolated temporary project, verified all three source SHA256s, and ran the bundled first-batch preview using the existing Python 3.11.11 environment. It reports **744 snapshots / six variables** and **no authentication/download**; no raw-output directory is created. No scientific code changed or broad suite rerun was needed for packaging. Live CDS retrieval remains unexecuted here. [Handoff verification](download_handoff_verification.json) records the checks, and the author's next step is to run the first explicit batch in the Mac Terminal using the private CDS configuration.
 
 Before the walkthrough, independently acquired the official February, June and July 2020 EIA-860M workbooks, verified XLSX container structure and inspected their Operating-sheet titles/column schemas. The three cached files total **24,613,753 bytes**; source URLs, retrieval timestamps and byte hashes are retained in the handoff record. Raw workbooks remain outside Git. Existing January and annual EIA-860/EIA-923 inputs will be reused. **Additional-period target matching is pending**; no new CF targets, fitted parameters or validation scores have been calculated. The 2021 observed-energy holdouts have not been opened. The full 2005–2024 weather retrieval remains unstarted.
+
+## December 1 repository cleanup
+
+Shortened the README to the study status, key January results, runnable commands, and links to methods and evidence. Moved the raw-pilot run sequence to the environment guide. Removed the original one-off January downloader from the active scripts after tracing its references. The original request remains in Git history, and the bounded validation downloader remains the programmatic entry point.
+
+Reviewed identical tracked files by Git blob hash. Retained the separately attributed license files and the three empty rolling-window catalogues, which record distinct validation periods and have individual paths in the verification manifest.
+
+In Python 3.11.11 with the pinned terrain requirements, source compilation and all 106 tests passed. A replay from committed inputs reproduced the original event tables and the modeled-PV comparison, including 545 and 502 simultaneous low hours respectively. The regenerated pilot histogram PNG had different bytes and the original image was restored. Scientific source files, datasets, and result artifacts were preserved. Raw-data reproduction and live CDS retrieval were outside this cleanup run.
 
 ## How to use this record for the paper
 

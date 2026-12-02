@@ -1,0 +1,4 @@
+definition,threshold,events,complete_context_events,hours,valid_demand_hours,high_demand_hours,high_demand_threshold_mw,event_demand_mw,matched_demand_difference_mw,matched_peak_share,control_peak_share,peak_net_load_mw,year_end_capacity_events,longest_joint_low_hours
+both_below_20pct_gt24h,0.2,2,2,85,85,0,35075.85,24842.55294117647,773.6051496696525,0.0,0.0,29047.0,2,43.0
+combined_below_6pct_48h,0.06,1,1,72,72,0,35075.85,24896.75,857.0563822751323,0.0,0.0,28929.0,1,
+lowest_5pct_combined_48h,0.13194779136454302,50,46,5765,5765,0,35075.85,23814.362879444925,154.99594635755003,0.0,0.0,29754.0,51,

@@ -1,20 +1,17 @@
-# Large data and archives
-/data/raw/*
-!/data/raw/.gitkeep
+# Local input downloads
+/data/raw/
+/weather/
 *.nc
-*.grib
-*.grib2
+*.xlsx
 *.zip
 
-# Credentials and environment secrets
-.cdsapirc
+# Local credentials
 .env
 .env.*
 !.env.example
 
-# Python, Spyder, notebooks, and macOS
+# Python and editor files
 __pycache__/
 *.py[cod]
-.ipynb_checkpoints/
-.spyproject/
+.venv/
 .DS_Store

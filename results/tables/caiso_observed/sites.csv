@@ -1,0 +1,11 @@
+fuel,plant_id,plant_name,net_generation_mwh,reporting_years,rank,latitude,longitude
+solar,57695,Topaz Solar Farm,8187050.0,7,1,35.405556,-120.068611
+solar,58388,Solar Star 1,6122958.0,7,2,34.8181,-118.4036
+solar,58389,Solar Star 2,5160901.0,7,3,34.848611,-118.352778
+solar,57993,"Desert Sunlight 300, LLC",4682977.0,7,4,33.823056,-115.393889
+solar,58462,McCoy Solar Energy Project Hybrid,4554951.0,7,5,33.694722,-114.739722
+wind,7526,Solano Wind,4233010.0,7,1,38.116415,-121.769031
+wind,57484,Manzana Wind LLC,3582690.0,7,2,34.9349,-118.4612
+wind,57514,Ocotillo Express LLC,3469643.0,7,3,32.752778,-116.044722
+wind,61582,Voyager Wind II,3293242.0,7,4,35.073377,-118.268616
+wind,58154,North Sky River Energy LLC,2907990.0,7,5,35.347778,-118.186389

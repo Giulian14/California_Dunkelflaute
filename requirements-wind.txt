@@ -1,4 +1,0 @@
-# Includes PV dependencies so the complete test suite can run.
--r requirements-pv.txt
-# Needed to reproduce EIA and CAISO workbook extraction.
-openpyxl==3.1.5

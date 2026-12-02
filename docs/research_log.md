@@ -9,3 +9,5 @@ The CAISO extract has 61,368 hourly positions. Independent direct rolling-window
 ## December 2, 2026
 
 Organized the repository around the observed CAISO analysis. Consolidated the window coverage calculation into the event analysis script, reduced the runtime dependencies, and verified that the published results reproduced from the same inputs.
+
+Added a [21-figure gallery](../results/figures) for observed capacity and generation, event timing and duration, ERA5 weather, demand exposure, and both December 2019 case studies. The figure script uses the same EIA and weather inputs and the same event definitions as the released analysis. Weather comparisons for the two strict events use the shared pool of matched hours outside both events.

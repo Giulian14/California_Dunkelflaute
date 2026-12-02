@@ -12,6 +12,7 @@ The study uses EIA hourly generation and demand, estimated monthly operating cap
 
 Both episodes under the 20% rule occurred in December 2019. The episode under the 6% rule overlapped the first of those events. Neither reference catalogue overlapped CAISO's top 5% of hourly demand. The weather comparisons characterize observed episodes in CAISO's reporting footprint. They do not estimate future outage risk.
 
+- [Figure gallery with 21 figures](results/figures)
 - [Study methods, interpretation, and full reproduction commands](docs/observed_caiso_2019_2025.md)
 - [Event catalogues, monthly capacity, and weather and demand comparisons](results/tables/caiso_observed)
 - [Source and output checksums](results/tables/caiso_observed/checksums.sha256)

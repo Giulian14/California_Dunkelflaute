@@ -8,7 +8,7 @@ import pandas as pd
 
 scripts = Path(__file__).resolve().parents[1] / 'scripts'
 sys.path.insert(0, str(scripts))
-spec = importlib.util.spec_from_file_location('observed_caiso', scripts/'25_analyze_observed_caiso.py')
+spec = importlib.util.spec_from_file_location('observed_caiso', scripts/'analyze_caiso.py')
 study = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(study)
 

@@ -32,13 +32,13 @@ The lower-output hours all had wind and solar observations. EIA's reported and a
 The source manifest under [results/tables/caiso_observed](../results/tables/caiso_observed) provides hashes and URLs. Download EIA workbooks and balance files outside Git. Statewide ERA5 archives are unnecessary.
 
 ```bash
-python -m pip install -r requirements-terrain.txt
-python scripts/24_prepare_observed_caiso.py hourly --inputs /path/to/balance --output /tmp/caiso/hourly_input.csv
-python scripts/24_prepare_observed_caiso.py capacity --inputs /path/to/inventories --output /tmp/caiso/capacity.csv
-python scripts/24_prepare_observed_caiso.py sites --inputs /path/to/inventories --output /tmp/caiso/sites.csv
-python scripts/26_fetch_caiso_site_weather.py --sites /tmp/caiso/sites.csv --output /tmp/caiso
-python scripts/25_analyze_observed_caiso.py --hourly /tmp/caiso/hourly_input.csv --capacity /tmp/caiso/capacity.csv --weather /tmp/caiso/weather --weather-sources /tmp/caiso/weather_sources.csv --output /tmp/caiso/results
-python scripts/27_plot_observed_caiso.py --series /tmp/caiso/results/hourly_caiso.csv --results /tmp/caiso/results --output /tmp/caiso/figures
+python -m pip install -r requirements.txt
+python scripts/prepare_caiso.py hourly --inputs /path/to/balance --output /tmp/caiso/hourly_input.csv
+python scripts/prepare_caiso.py capacity --inputs /path/to/inventories --output /tmp/caiso/capacity.csv
+python scripts/prepare_caiso.py sites --inputs /path/to/inventories --output /tmp/caiso/sites.csv
+python scripts/fetch_site_weather.py --sites /tmp/caiso/sites.csv --output /tmp/caiso
+python scripts/analyze_caiso.py --hourly /tmp/caiso/hourly_input.csv --capacity /tmp/caiso/capacity.csv --weather /tmp/caiso/weather --weather-sources /tmp/caiso/weather_sources.csv --output /tmp/caiso/results
+python scripts/plot_caiso.py --series /tmp/caiso/results/hourly_caiso.csv --results /tmp/caiso/results --output /tmp/caiso/figures
 ```
 
 Create the output directory before the first command. Use local inventory filenames `860_YYYY.zip` and `923_YYYY.zip`, and balance filenames `YYYY_Jan_Jun.csv` and `YYYY_Jul_Dec.csv`. The weather fetcher can replay data already stored under its output directory without network requests.

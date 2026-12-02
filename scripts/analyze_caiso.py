@@ -6,8 +6,6 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-from energy_events import coverage_from_windows
-
 RULES = ['both_below_20pct_gt24h','combined_below_6pct_48h','lowest_5pct_combined_48h']
 WEATHER = {'wind':'wind_speed_100m','solar':'shortwave_radiation','demand':'temperature_2m'}
 UNITS = {'wind_speed_100m':'m/s','shortwave_radiation':'W/m²',
@@ -40,6 +38,20 @@ def load_grid(path, capacity):
 def runs(mask):
     """Return positions [start, stop) of continuous True intervals."""
     return np.flatnonzero(np.diff(np.r_[False,mask,False])).reshape(-1,2)
+
+
+def coverage_from_windows(qualifying_endpoints, window_hours):
+    """Union hourly intervals covered by complete qualifying windows."""
+    flags = np.asarray(qualifying_endpoints, dtype=bool)
+    if flags.ndim != 1 or window_hours < 1:
+        raise ValueError('Expected a one-dimensional mask and a positive window length.')
+    ends = np.flatnonzero(flags)
+    if (ends < window_hours - 1).any():
+        raise ValueError('A qualifying window requires complete input context.')
+    difference = np.zeros(len(flags) + 1, dtype=np.int64)
+    np.add.at(difference, ends - window_hours + 1, 1)
+    np.add.at(difference, ends + 1, -1)
+    return np.cumsum(difference[:-1]) > 0
 
 
 def classify(frame):

@@ -1,5 +1,10 @@
 # California Dunkelflaute Research
 
+## Observed CAISO study, 2019–2025
+
+A separate analysis uses EIA-930 hourly generation and demand, monthly EIA-860 capacity estimates and ERA5 weather at the leading wind and solar plants. It identifies two joint low-output events, both in December 2019. See [methods and results](docs/observed_caiso_2019_2025.md).
+
+
 Graduate project for EN 530.637 — Energy Meteorology, Johns Hopkins University.
 
 The [dated research log](docs/research_log.md) records the workflow, decisions, checks, results and limitations needed for later methods writing. Earlier history is explicitly marked as reconstructed.

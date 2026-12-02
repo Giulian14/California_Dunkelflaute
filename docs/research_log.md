@@ -331,3 +331,10 @@ Before the walkthrough, independently acquired the official February, June and J
 Use the linked source and algorithm records to write a reproducible methods narrative. Summarize the original proxy as a pilot, then explain the selected final physical models and event definitions. Keep alternative scenarios in a sensitivity subsection. Put environment troubleshooting and detailed execution history in a reproducibility appendix rather than presenting each interactive-console action as a scientific method.
 
 Before final writing, check every reported number against the matching scenario, interval support, denominator, source version and verification record. Preserve the distinction between modeled energy availability, actual generation, climatological rarity and electricity adequacy.
+
+
+## December 1 observed CAISO study
+
+Implemented the revised 2019–2025 study using reported EIA-930 generation and demand, monthly EIA-860 capacity proxies, EIA-923 plant generation ranks and 15 ERA5 weather series. [Methods and findings](observed_caiso_2019_2025.md) describe the matching criteria, threshold conventions, 2025 source split, model limits and replication commands. [Results and source checksums](../results/tables/caiso_observed) record the 2 strict events, 1 combined event and 50 exploratory lulls. The observed study sits alongside the prior reanalysis and long-record experiments.
+
+The CAISO extract reproduced the previously verified 61,368 timestamps and retained fields. Independent direct rolling-support calculations agreed with the event flags. Both reference-rule event catalogues were checked against the original EIA-930 reported values. The pinned Python 3.11.11 environment passed all 109 repository tests, including new fixtures for strict duration, required window support and local-hour controls. Weather comparisons are descriptive and do not imply forecasting skill or loss of load.

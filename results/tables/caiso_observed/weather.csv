@@ -1,0 +1,61 @@
+kind,site,definition,variable,units,matched_hours,target_mean,control_mean,difference
+demand,Los Angeles,top_5pct_demand,temperature_2m,°C,2894,27.809778852798893,24.347353248364094,3.462425604434803
+demand,Los Angeles,top_5pct_summer_demand,temperature_2m,°C,773,28.05575679172057,25.394628385494894,2.6611284062256764
+demand,Los Angeles,top_5pct_winter_demand,temperature_2m,°C,759,13.89064558629776,14.309227425866649,-0.41858183956889083
+demand,Los Angeles,both_below_20pct_gt24h,temperature_2m,°C,85,13.087058823529413,12.459659163989794,0.627399659539619
+demand,Los Angeles,combined_below_6pct_48h,temperature_2m,°C,72,14.294444444444444,12.677799823633158,1.616644620811288
+demand,Los Angeles,lowest_5pct_combined_48h,temperature_2m,°C,5117,13.953683799101036,13.729900830789706,0.22378296831133154
+demand,San Diego,top_5pct_demand,temperature_2m,°C,2894,22.273496890117485,20.516000568497265,1.7574963216202202
+demand,San Diego,top_5pct_summer_demand,temperature_2m,°C,773,22.242173350582142,20.805529938614793,1.4366434119673546
+demand,San Diego,top_5pct_winter_demand,temperature_2m,°C,759,14.333069828722005,14.61087338986165,-0.27780356113964927
+demand,San Diego,both_below_20pct_gt24h,temperature_2m,°C,85,14.95294117647059,14.087630308238827,0.865310868231761
+demand,San Diego,combined_below_6pct_48h,temperature_2m,°C,72,15.659722222222221,14.220464065255733,1.4392581569664902
+demand,San Diego,lowest_5pct_combined_48h,temperature_2m,°C,5117,14.703380887238618,14.435104586674946,0.26827630056367163
+demand,San Jose,top_5pct_demand,temperature_2m,°C,2894,25.321147201105735,21.559167259276045,3.7619799418296926
+demand,San Jose,top_5pct_summer_demand,temperature_2m,°C,773,26.03324708926261,22.722794877031987,3.31045221223063
+demand,San Jose,top_5pct_winter_demand,temperature_2m,°C,759,8.993544137022399,9.990579023677348,-0.9970348866549493
+demand,San Jose,both_below_20pct_gt24h,temperature_2m,°C,85,8.764705882352942,9.522074760938857,-0.7573688785859172
+demand,San Jose,combined_below_6pct_48h,temperature_2m,°C,72,11.209722222222222,9.425672398589064,1.7840498236331568
+demand,San Jose,lowest_5pct_combined_48h,temperature_2m,°C,5117,9.948153214774281,9.604221499816461,0.34393171495781955
+demand,Fresno,top_5pct_demand,temperature_2m,°C,2894,35.521838286109194,31.594296425262133,3.9275418608470596
+demand,Fresno,top_5pct_summer_demand,temperature_2m,°C,773,36.939456662354466,34.3850072617219,2.5544494006325618
+demand,Fresno,top_5pct_winter_demand,temperature_2m,°C,759,9.432806324110672,10.944060876209992,-1.511254552099321
+demand,Fresno,both_below_20pct_gt24h,temperature_2m,°C,85,10.885882352941175,10.368196038804559,0.5176863141366183
+demand,Fresno,combined_below_6pct_48h,temperature_2m,°C,72,11.948611111111113,10.459204144620811,1.4894069664902996
+demand,Fresno,lowest_5pct_combined_48h,temperature_2m,°C,5117,10.892671487199532,10.538500416879643,0.35417107031988865
+demand,Sacramento,top_5pct_demand,temperature_2m,°C,2894,31.753628196268142,27.528208937760773,4.225419258507367
+demand,Sacramento,top_5pct_summer_demand,temperature_2m,°C,773,33.39663648124191,29.56777872639177,3.828857754850149
+demand,Sacramento,top_5pct_winter_demand,temperature_2m,°C,759,9.382345191040843,10.830459214025005,-1.4481140229841618
+demand,Sacramento,both_below_20pct_gt24h,temperature_2m,°C,85,10.201176470588235,10.701164021164022,-0.49998755057578587
+demand,Sacramento,combined_below_6pct_48h,temperature_2m,°C,72,12.319444444444445,10.579552469135804,1.739891975308642
+demand,Sacramento,lowest_5pct_combined_48h,temperature_2m,°C,5117,10.604866132499513,10.470897400448385,0.13396873205112686
+solar,Topaz Solar Farm,both_below_20pct_gt24h,shortwave_radiation,W/m²,29,133.48275862068965,231.79416523055053,-98.31140660986084
+solar,Topaz Solar Farm,combined_below_6pct_48h,shortwave_radiation,W/m²,30,226.2,242.0847883597884,-15.88478835978836
+solar,Topaz Solar Farm,lowest_5pct_combined_48h,shortwave_radiation,W/m²,2120,252.33632075471698,320.32907470787967,-67.99275395316272
+solar,Solar Star 1,both_below_20pct_gt24h,shortwave_radiation,W/m²,29,100.34482758620689,249.37877328335122,-149.0339456971443
+solar,Solar Star 1,combined_below_6pct_48h,shortwave_radiation,W/m²,30,176.5,266.53082010582006,-90.03082010582014
+solar,Solar Star 1,lowest_5pct_combined_48h,shortwave_radiation,W/m²,2120,262.01981132075474,338.91219943378934,-76.89238811303463
+solar,Solar Star 2,both_below_20pct_gt24h,shortwave_radiation,W/m²,29,93.75862068965517,250.70801507692116,-156.94939438726598
+solar,Solar Star 2,combined_below_6pct_48h,shortwave_radiation,W/m²,30,174.6,267.93544973544977,-93.33544973544973
+solar,Solar Star 2,lowest_5pct_combined_48h,shortwave_radiation,W/m²,2120,267.2603773584906,342.5433490275836,-75.28297166909302
+solar,"Desert Sunlight 300, LLC",both_below_20pct_gt24h,shortwave_radiation,W/m²,25,142.84,304.51561113216286,-161.67561113216286
+solar,"Desert Sunlight 300, LLC",combined_below_6pct_48h,shortwave_radiation,W/m²,27,201.40740740740742,321.72369194591414,-120.31628453850675
+solar,"Desert Sunlight 300, LLC",lowest_5pct_combined_48h,shortwave_radiation,W/m²,2029,322.4736323311976,382.77548369100504,-60.30185135980744
+solar,McCoy Solar Energy Project Hybrid,both_below_20pct_gt24h,shortwave_radiation,W/m²,25,165.76,305.39932648449883,-139.6393264844989
+solar,McCoy Solar Energy Project Hybrid,combined_below_6pct_48h,shortwave_radiation,W/m²,27,209.92592592592592,325.1502057613169,-115.22427983539097
+solar,McCoy Solar Energy Project Hybrid,lowest_5pct_combined_48h,shortwave_radiation,W/m²,2032,327.7042322834646,383.3363317202919,-55.63209943682743
+wind,Solano Wind,both_below_20pct_gt24h,wind_speed_100m,m/s,85,2.9609411764705884,3.9922632640441966,-1.031322087573609
+wind,Solano Wind,combined_below_6pct_48h,wind_speed_100m,m/s,72,2.8530555555555557,3.924570105820106,-1.0715145502645504
+wind,Solano Wind,lowest_5pct_combined_48h,wind_speed_100m,m/s,5117,3.4206527262067623,3.500248744780872,-0.07959601857411047
+wind,Manzana Wind LLC,both_below_20pct_gt24h,wind_speed_100m,m/s,85,3.3809411764705875,4.063020196053665,-0.6820790195830762
+wind,Manzana Wind LLC,combined_below_6pct_48h,wind_speed_100m,m/s,72,3.569861111111111,4.017142305996472,-0.44728119488536155
+wind,Manzana Wind LLC,lowest_5pct_combined_48h,wind_speed_100m,m/s,5117,3.407226890756302,3.738136135479083,-0.3309092447227806
+wind,Ocotillo Express LLC,both_below_20pct_gt24h,wind_speed_100m,m/s,85,1.6531764705882355,2.218292581282439,-0.5651161106942041
+wind,Ocotillo Express LLC,combined_below_6pct_48h,wind_speed_100m,m/s,72,1.4029166666666668,2.2226780202821868,-0.8197613536155204
+wind,Ocotillo Express LLC,lowest_5pct_combined_48h,wind_speed_100m,m/s,5117,2.029237834668751,2.8169664950826827,-0.7877286604139314
+wind,Voyager Wind II,both_below_20pct_gt24h,wind_speed_100m,m/s,85,3.254823529411765,4.284995574180159,-1.0301720447683937
+wind,Voyager Wind II,combined_below_6pct_48h,wind_speed_100m,m/s,72,3.183611111111111,4.25400352733686,-1.0703924162257497
+wind,Voyager Wind II,lowest_5pct_combined_48h,wind_speed_100m,m/s,5117,3.655509087355872,4.58306024351808,-0.9275511561622083
+wind,North Sky River Energy LLC,both_below_20pct_gt24h,wind_speed_100m,m/s,85,3.1279999999999992,4.056150855154913,-0.9281508551549119
+wind,North Sky River Energy LLC,combined_below_6pct_48h,wind_speed_100m,m/s,72,3.268472222222222,4.002241512345679,-0.7337692901234569
+wind,North Sky River Energy LLC,lowest_5pct_combined_48h,wind_speed_100m,m/s,5117,3.4115927301153017,4.036983161377541,-0.6253904312622389
